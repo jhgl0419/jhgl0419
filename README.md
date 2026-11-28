@@ -32,8 +32,14 @@ I like taking programs apart — piecing together clues in code and memory to re
 ### 🛠 Tech Stack
 
 **Languages**
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jhgl0419)](https://github.com/jhgl0419/github-readme-stats)
+
+**🦀 Currently learning Rust, aiming to make it my primary language.**
+
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly_(x86%2FARM)-000000?style=flat-square)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
