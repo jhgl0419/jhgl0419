@@ -62,7 +62,7 @@ I like taking programs apart — piecing together clues in code and memory to re
 - 💼 LinkedIn — [jeonghyun-han-dev](https://www.linkedin.com/in/jeonghyun-han-dev/)
 - 📧 supercsehan@gmail.com
 
-## SOLVED.AC
+## BaekJoon Online Judge
 
 <div align="left">
   <a href="https://solved.ac/supercsehan">
