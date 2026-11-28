@@ -42,8 +42,6 @@ I like taking programs apart — piecing together clues in code and memory to re
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly_(x86%2FARM)-000000?style=flat-square)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Systems & Security**
